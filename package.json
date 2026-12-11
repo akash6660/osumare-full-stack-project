@@ -1,0 +1,1 @@
+{"name":"osumare-real-estate","version":"1.0.0","private":true,"type":"module","engines":{"node":">=18"},"scripts":{"start":"node backend/server.js","preview":"node backend/preview.js","test":"node --test tests/core.test.js","test:api":"node --test tests/http.test.js","test:express":"node --test tests/express.test.js"},"dependencies":{"express":"^4.21.2"}}

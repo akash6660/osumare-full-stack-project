@@ -1,0 +1,1 @@
+import {test} from 'node:test';import {createServer} from 'node:http';import {createApp} from '../backend/server.js';import {verifyServer} from './http-suite.js';test('HTTP contract with Express',()=>verifyServer(createServer(createApp())));

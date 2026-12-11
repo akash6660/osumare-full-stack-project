@@ -1,0 +1,1 @@
+import {test} from 'node:test';import {createPreview} from '../backend/preview.js';import {verifyServer} from './http-suite.js';test('HTTP contract with local preview',()=>verifyServer(createPreview()));

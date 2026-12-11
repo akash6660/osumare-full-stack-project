@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osumare | Task workspace</title>
+<link rel="stylesheet" href="/workspace.css">
+<script src="/workspace.js" defer>
+</script>
+</head>
+<body>
+<header class="top">
+<a href="/">
+<img src="/assets/logo.webp" width="136" height="80" alt="Osumare">
+</a>
+<span>Internal workspace</span>
+<a class="back" href="/">← Landing page</a>
+</header>
+<main>
+<section class="intro">
+<div>
+<p class="eyebrow">CAMPAIGN OPERATIONS</p>
+<h1>Task workspace</h1>
+<p>Organize your marketing work, track progress and keep tasks moving.</p>
+</div>
+<button class="primary" id="add">+ New task</button>
+</section>
+<div class="stats">
+<article>
+<span>All tasks</span>
+<strong id="total">—</strong>
+</article>
+<article>
+<span>To do</span>
+<strong id="todo">—</strong>
+</article>
+<article>
+<span>In progress</span>
+<strong id="progress">—</strong>
+</article>
+<article>
+<span>Completed</span>
+<strong id="done">—</strong>
+</article>
+</div>
+<section class="panel">
+<div class="panel-top">
+<div>
+<h2>Campaign tasks</h2>
+<p>Manage and update your team's work.</p>
+</div>
+<span class="live" id="connection">Connecting…</span>
+</div>
+<div class="filters">
+<label>Search<input id="search" type="search" placeholder="Search tasks…" maxlength="200">
+</label>
+<label>Status<select id="filter">
+<option value="">All statuses</option>
+<option value="todo">To do</option>
+<option value="progress">In progress</option>
+<option value="done">Completed</option>
+</select>
+</label>
+<label>Priority<select id="priority">
+<option value="">All priorities</option>
+<option>high</option>
+<option>medium</option>
+<option>low</option>
+</select>
+</label>
+<label>Sort by<select id="sort">
+<option value="newest">Newest first</option>
+<option value="oldest">Oldest first</option>
+<option value="title">Title A–Z</option>
+<option value="priority">Priority</option>
+</select>
+</label>
+</div>
+<p id="notice" role="status" aria-live="polite">
+</p>
+<div id="list" class="task-list" aria-live="polite">
+</div>
+<div class="pagination">
+<span id="page-info">
+</span>
+<div>
+<button id="prev" class="secondary">Previous</button> <button id="next" class="secondary">Next</button>
+</div>
+</div>
+</section>
+<p class="footnote">Demo workspace · Tasks are stored in memory and reset when the server restarts.</p>
+</main>
+<dialog id="editor">
+<form id="task-form">
+<div class="dialog-head">
+<h2 id="dialog-title">New task</h2>
+<button type="button" class="close" aria-label="Close">×</button>
+</div>
+<label>Title<input name="title" required maxlength="100">
+</label>
+<label>Description<textarea name="description" required maxlength="1000" rows="4">
+</textarea>
+</label>
+<div class="form-row">
+<label>Status<select name="status">
+<option value="todo">To do</option>
+<option value="progress">In progress</option>
+<option value="done">Completed</option>
+</select>
+</label>
+<label>Priority<select name="priority">
+<option value="low">Low</option>
+<option value="medium" selected>Medium</option>
+<option value="high">High</option>
+</select>
+</label>
+</div>
+<p id="form-error" role="alert">
+</p>
+<div class="actions">
+<button type="button" class="secondary cancel">Cancel</button>
+<button type="submit" class="primary">Save task</button>
+</div>
+</form>
+</dialog>
+<dialog id="delete-dialog">
+<h2>Delete task?</h2>
+<p id="delete-name">
+</p>
+<div class="actions">
+<button id="cancel-delete" class="secondary">Cancel</button>
+<button id="confirm-delete" class="danger">Delete task</button>
+</div>
+</dialog>
+</body>
+</html>
